@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sess07_properties_indexes_and_records\Sess07_properties_indexes_and_records.csproj" />
+    <ProjectReference Include="..\sess08_namespaces_and_exceptions\sess08_namespaces_and_exceptions.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "Sess07_properties_indexes_and_records/1.0.0": {
+        "runtime": {
+          "Sess07_properties_indexes_and_records.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Sess07_properties_indexes_and_records/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,5 @@
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess08_namespaces_and_exceptions\obj\Debug\net6.0\sess08_namespaces_and_exceptions.csproj.AssemblyReference.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess08_namespaces_and_exceptions\obj\Debug\net6.0\sess08_namespaces_and_exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess08_namespaces_and_exceptions\obj\Debug\net6.0\sess08_namespaces_and_exceptions.AssemblyInfoInputs.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess08_namespaces_and_exceptions\obj\Debug\net6.0\sess08_namespaces_and_exceptions.AssemblyInfo.cs
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess08_namespaces_and_exceptions\obj\Debug\net6.0\sess08_namespaces_and_exceptions.csproj.CoreCompileInputs.cache

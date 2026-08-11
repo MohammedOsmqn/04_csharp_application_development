@@ -1,0 +1,14 @@
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\bin\Debug\net6.0\Sess07_properties_indexes_and_records.exe
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\bin\Debug\net6.0\Sess07_properties_indexes_and_records.deps.json
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\bin\Debug\net6.0\Sess07_properties_indexes_and_records.runtimeconfig.json
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\bin\Debug\net6.0\Sess07_properties_indexes_and_records.dll
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\bin\Debug\net6.0\Sess07_properties_indexes_and_records.pdb
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\Sess07_properties_indexes_and_records.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\Sess07_properties_indexes_and_records.AssemblyInfoInputs.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\Sess07_properties_indexes_and_records.AssemblyInfo.cs
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\Sess07_properties_indexes_and_records.csproj.CoreCompileInputs.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\Sess07_properties_indexes_and_records.dll
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\refint\Sess07_properties_indexes_and_records.dll
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\Sess07_properties_indexes_and_records.pdb
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\Sess07_properties_indexes_and_records.genruntimeconfig.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\Sess07_properties_indexes_and_records\obj\Debug\net6.0\ref\Sess07_properties_indexes_and_records.dll

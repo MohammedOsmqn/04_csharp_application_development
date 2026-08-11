@@ -1,0 +1,141 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "sess04_classes_and_methods/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "compile": {
+          "bin/placeholder/sess04_classes_and_methods.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/sess04_classes_and_methods.dll": {}
+        }
+      },
+      "Sess07_properties_indexes_and_records/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "compile": {
+          "bin/placeholder/Sess07_properties_indexes_and_records.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Sess07_properties_indexes_and_records.dll": {}
+        }
+      },
+      "sess08_namespaces_and_exceptions/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v6.0",
+        "dependencies": {
+          "Sess07_properties_indexes_and_records": "1.0.0",
+          "sess04_classes_and_methods": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/sess08_namespaces_and_exceptions.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/sess08_namespaces_and_exceptions.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sess04_classes_and_methods/1.0.0": {
+      "type": "project",
+      "path": "../sess04_classes_and_methods/sess04_classes_and_methods.csproj",
+      "msbuildProject": "../sess04_classes_and_methods/sess04_classes_and_methods.csproj"
+    },
+    "Sess07_properties_indexes_and_records/1.0.0": {
+      "type": "project",
+      "path": "../Sess07_properties_indexes_and_records/Sess07_properties_indexes_and_records.csproj",
+      "msbuildProject": "../Sess07_properties_indexes_and_records/Sess07_properties_indexes_and_records.csproj"
+    },
+    "sess08_namespaces_and_exceptions/1.0.0": {
+      "type": "project",
+      "path": "../sess08_namespaces_and_exceptions/sess08_namespaces_and_exceptions.csproj",
+      "msbuildProject": "../sess08_namespaces_and_exceptions/sess08_namespaces_and_exceptions.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "Sess07_properties_indexes_and_records >= 1.0.0",
+      "sess08_namespaces_and_exceptions >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\m.osman\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\m.osman\\Documents\\ADSE 2309\\Sem2\\04_csharp_application_development\\adse2309\\sess09_event_delegates_and_collections\\sess09_event_delegates_and_collections.csproj",
+      "projectName": "sess09_event_delegates_and_collections",
+      "projectPath": "C:\\Users\\m.osman\\Documents\\ADSE 2309\\Sem2\\04_csharp_application_development\\adse2309\\sess09_event_delegates_and_collections\\sess09_event_delegates_and_collections.csproj",
+      "packagesPath": "C:\\Users\\m.osman\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\m.osman\\Documents\\ADSE 2309\\Sem2\\04_csharp_application_development\\adse2309\\sess09_event_delegates_and_collections\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\m.osman\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\m.osman\\Documents\\ADSE 2309\\Sem2\\04_csharp_application_development\\adse2309\\Sess07_properties_indexes_and_records\\Sess07_properties_indexes_and_records.csproj": {
+              "projectPath": "C:\\Users\\m.osman\\Documents\\ADSE 2309\\Sem2\\04_csharp_application_development\\adse2309\\Sess07_properties_indexes_and_records\\Sess07_properties_indexes_and_records.csproj"
+            },
+            "C:\\Users\\m.osman\\Documents\\ADSE 2309\\Sem2\\04_csharp_application_development\\adse2309\\sess08_namespaces_and_exceptions\\sess08_namespaces_and_exceptions.csproj": {
+              "projectPath": "C:\\Users\\m.osman\\Documents\\ADSE 2309\\Sem2\\04_csharp_application_development\\adse2309\\sess08_namespaces_and_exceptions\\sess08_namespaces_and_exceptions.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.100"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

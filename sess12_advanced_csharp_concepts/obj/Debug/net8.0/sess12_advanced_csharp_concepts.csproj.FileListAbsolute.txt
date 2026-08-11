@@ -1,0 +1,5 @@
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess12_advanced_csharp_concepts\obj\Debug\net8.0\sess12_advanced_csharp_concepts.csproj.AssemblyReference.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess12_advanced_csharp_concepts\obj\Debug\net8.0\sess12_advanced_csharp_concepts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess12_advanced_csharp_concepts\obj\Debug\net8.0\sess12_advanced_csharp_concepts.AssemblyInfoInputs.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess12_advanced_csharp_concepts\obj\Debug\net8.0\sess12_advanced_csharp_concepts.AssemblyInfo.cs
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess12_advanced_csharp_concepts\obj\Debug\net8.0\sess12_advanced_csharp_concepts.csproj.CoreCompileInputs.cache

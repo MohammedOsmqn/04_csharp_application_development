@@ -1,0 +1,5 @@
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess06_abstract_classes_and_interfaces\obj\Debug\net6.0\sess06_abstract_classes_and_interfaces.csproj.AssemblyReference.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess06_abstract_classes_and_interfaces\obj\Debug\net6.0\sess06_abstract_classes_and_interfaces.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess06_abstract_classes_and_interfaces\obj\Debug\net6.0\sess06_abstract_classes_and_interfaces.AssemblyInfoInputs.cache
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess06_abstract_classes_and_interfaces\obj\Debug\net6.0\sess06_abstract_classes_and_interfaces.AssemblyInfo.cs
+C:\Users\m.osman\Documents\ADSE 2309\Sem2\04_csharp_application_development\adse2309\sess06_abstract_classes_and_interfaces\obj\Debug\net6.0\sess06_abstract_classes_and_interfaces.csproj.CoreCompileInputs.cache
